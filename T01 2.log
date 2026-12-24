@@ -1,0 +1,4 @@
+$ python3 analyze_logs.py practice-data.csv
+OK: 24 events; likely_false_positive=2, conflict_check=2, allowed_verify=3, blocked=5, pending_review=12
+likely false positives: EVENT-0010, EVENT-0015
+exit code: 0

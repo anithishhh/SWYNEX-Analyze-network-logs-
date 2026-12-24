@@ -1,0 +1,4 @@
+asset,total,likely_false_positive,conflict_check,allowed_verify,blocked,pending_review
+LAB-01,8,0,1,0,2,5
+LAB-02,10,2,1,2,1,4
+LAB-03,6,0,0,1,2,3

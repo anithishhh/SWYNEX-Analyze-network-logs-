@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 events grouped into 3 assets and matching Task 1 counts,"OK: 24 events; likely_false_positive=2, conflict_check=2, allowed_verify=3, blocked=5, pending_review=12; likely false positives: EVENT-0010, EVENT-0015",pass,T01.log
+T02,Missing or empty input,Rejected (no records); outputs unchanged,REJECTED: no records; outputs unchanged: True,pass,T02.log
+T03,Constraint violation: severity=critical,Rejected (invalid severity); outputs unchanged,REJECTED: EVENT-0001: invalid severity 'critical'; outputs unchanged: True,pass,T03.log

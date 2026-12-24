@@ -1,0 +1,4 @@
+asset,owner,owner_source,services_observed,event_count,low,medium,high
+LAB-01,Practice Owner A,SYNTHETIC,Consultation; Installation,8,2,3,3
+LAB-02,Practice Owner B,SYNTHETIC,Consultation; Installation; Repair,10,6,0,4
+LAB-03,Practice Owner C,SYNTHETIC,Installation; Repair,6,2,1,3
